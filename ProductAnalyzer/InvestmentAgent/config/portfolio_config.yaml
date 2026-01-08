@@ -1,0 +1,105 @@
+# Portfolio Configuration
+# User preferences, investment strategy, and risk parameters
+
+user:
+  name: "Portfolio User"
+  base_currency: USD
+  risk_tolerance: moderate  # conservative, moderate, aggressive
+  investment_horizon_years: 10
+
+strategy:
+  type: balanced  # dividend, growth, value, balanced
+
+  objectives:
+    - capital_appreciation
+    - dividend_income
+    - risk_mitigation
+
+  # Target allocation percentages
+  allocation_targets:
+    stocks: 0.70      # 70% in individual stocks
+    etfs: 0.30        # 30% in ETFs
+
+  # Maximum sector exposure limits (percentage of total portfolio)
+  sector_limits:
+    technology: 0.30
+    financials: 0.20
+    healthcare: 0.20
+    consumer_discretionary: 0.15
+    consumer_staples: 0.10
+    energy: 0.10
+    industrials: 0.10
+    utilities: 0.05
+    real_estate: 0.05
+    materials: 0.05
+    communication_services: 0.10
+    other: 0.05
+
+  # Geographic allocation targets
+  geographic_targets:
+    us: 0.60          # 60% US markets
+    europe: 0.30      # 30% European markets
+    other: 0.10       # 10% other markets
+
+rebalancing:
+  threshold_percent: 5.0      # Trigger rebalancing when allocation drifts by 5%
+  review_frequency_days: 30   # Review portfolio every 30 days
+
+risk_parameters:
+  max_position_size: 0.15     # Maximum 15% in single position
+  min_position_size: 0.02     # Minimum 2% position size (for diversification)
+  target_sharpe_ratio: 1.0    # Target Sharpe ratio
+  max_portfolio_volatility: 0.20  # Maximum 20% annualized volatility
+  max_drawdown_tolerance: 0.25    # Maximum acceptable drawdown: 25%
+
+benchmarks:
+  primary: "^GSPC"    # S&P 500 (US benchmark)
+  secondary: "^FTSE"  # FTSE 100 (European benchmark)
+  risk_free_rate: 0.04  # 4% annual risk-free rate (for Sharpe calculation)
+
+# Transaction fee assumptions (for performance calculations)
+transaction_costs:
+  commission_per_trade: 0.0    # $0 commission (most brokers are commission-free now)
+  spread_percentage: 0.001     # 0.1% spread assumption
+
+# Report settings
+reporting:
+  default_report_type: full    # full, summary, quick
+  include_sections:
+    - executive_summary
+    - performance_analysis
+    - diversification_analysis
+    - risk_assessment
+    - market_outlook
+    - recommendations
+    - changes_since_last_report
+
+  chart_types:
+    - portfolio_composition
+    - sector_allocation
+    - geographic_allocation
+    - performance_over_time
+    - risk_return_scatter
+
+  comparison_periods:
+    - 1_day
+    - 1_week
+    - 1_month
+    - 3_months
+    - ytd
+    - 1_year
+    - all_time
+
+# Investment preferences
+preferences:
+  # Dividend preferences
+  min_dividend_yield: 0.0       # No minimum requirement for balanced strategy
+  dividend_reinvestment: true
+
+  # Quality metrics preferences
+  prefer_profitable_companies: true
+  min_market_cap_millions: 1000  # Prefer companies with > $1B market cap
+
+  # Trading preferences
+  max_trades_per_month: 10
+  prefer_liquid_stocks: true     # Prefer stocks with good trading volume
